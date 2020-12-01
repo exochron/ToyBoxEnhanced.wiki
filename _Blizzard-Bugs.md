@@ -24,4 +24,4 @@ test:SetScript("OnEvent", function(self, event, arg1, arg2)
 end)
 ```
 This only happens during the first character login of a fresh started game client.
-Knowing that, I was able to avoid that.
+Knowing that, I was able to avoid this bug.
